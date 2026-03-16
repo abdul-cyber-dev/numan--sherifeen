@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numan Sherifdeen | Mechatronics & IoT Engineer</title>
+    <style>
+        /* --- Base Settings --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            color: #2c3e50;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: #555;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- Navigation --- */
+        nav {
+            background: #ffffff;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #1e3c72;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav ul li a {
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #f39c12;
+        }
+
+        /* --- Hero Header --- */
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 8rem 2rem;
+            border-bottom: 5px solid #f39c12;
+        }
+
+        header h1 {
+            color: #ffffff;
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            opacity: 0.9;
+            color: #ecf0f1;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .btn {
+            background: #f39c12;
+            color: #fff;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background 0.3s, transform 0.2s;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #d68910;
+            transform: translateY(-2px);
+        }
+
+        /* --- Sections Layout --- */
+        section {
+            max-width: 900px;
+            margin: 4rem auto;
+            padding: 2rem;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        section h2 {
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #7f8c8d;
+        }
+
+        /* --- Grid Layouts (Projects & Skills) --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        /* --- Project Cards --- */
+        .card {
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: #fcfcfc;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 1rem;
+        }
+
+        .tech-tags span {
+            background: #edf2f7;
+            color: #2c3e50;
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* --- Skills Layout --- */
+        .skill-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-group h4 {
+            margin-bottom: 0.8rem;
+            color: #2a5298;
+        }
+
+        .skill-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-list li {
+            background: #2c3e50;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        /* --- Footer / Contact --- */
+        footer {
+            background: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+        }
+
+        footer h2 {
+            color: #95a5a6;
+            border-bottom: 1px solid #34495e;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 1rem;
+        }
+
+        .contact-links a {
+            color: #f39c12;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .contact-links a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Numan Sherifdeen</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1>Hello, I'm Numan Sherifdeen</h1>
+        <p>A Mechatronics Engineering student passionate about IoT systems, smart automation, and agricultural
+            technology.</p>
+        <a href="#projects" class="btn">View My Projects</a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a driven Mechatronics Engineering student with a deep fascination for bridging hardware and software. My
+            background is rooted in electrical design and smart automation, with a specific interest in leveraging
+            technology to solve real-world problems in agriculture and beyond.</p>
+        <p><strong>My Mission:</strong> To engineer intelligent, scalable solutions—like IoT-driven agricultural
+            systems—that improve efficiency and sustainability.</p>
+        <p>Beyond the circuit board, I am passionate about aviation engineering, actively develop business initiatives
+            like Harji Farms, and take pride in my leadership roles, such as organizing programs and seminars with MSSN.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Featured Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Wearable Livestock Health Monitor</h3>
+                <p><strong>Problem:</strong> Difficulty in tracking herd health and preventing disease spread in large
+                    farms.</p>
+                <p><strong>Solution:</strong> Designed an IoT system utilizing wearable sensors to monitor real-time
+                    livestock vitals and GPS location, integrating data into a mobile app.</p>
+                <div class="tech-tags">
+                    <span>IoT</span><span>Arduino</span><span>Sensors</span><span>App Integration</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Smart Mini Meat Cooler</h3>
+                <p><strong>Problem:</strong> Spoilage of meat products due to unstable temperature environments.</p>
+                <p><strong>Solution:</strong> Engineered an Arduino-based automated cooling system that dynamically
+                    adjusts temperature for optimal meat preservation.</p>
+                <div class="tech-tags">
+                    <span>Arduino</span><span>Circuit Design</span><span>Thermal Management</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Smart Agricultural Controllers</h3>
+                <p><strong>Solution:</strong> Developed automated Borehole Controllers and Smart Irrigation Systems to
+                    optimize water usage in farming, triggering pumps only when soil moisture drops below specific
+                    thresholds.</p>
+                <div class="tech-tags">
+                    <span>Automation</span><span>IoT</span><span>Electrical Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skill-group">
+            <h4>Engineering & Hardware</h4>
+            <ul class="skill-list">
+                <li>Arduino</li>
+                <li>Circuit Design</li>
+                <li>Sensor Integration</li>
+                <li>Electrical Installation</li>
+            </ul>
+        </div>
+
+        <div class="skill-group">
+            <h4>Software & IoT</h4>
+            <ul class="skill-list">
+                <li>Python (Backend)</li>
+                <li>IoT Platforms</li>
+                <li>MIT App Inventor</li>
+            </ul>
+        </div>
+
+        <div class="skill-group">
+            <h4>Tools</h4>
+            <ul class="skill-list">
+                <li>AutoCAD</li>
+                <li>MATLAB</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="experience">
+        <h2>Experience & Leadership</h2>
+        <h3>Electrical Engineering Intern</h3>
+        <p>Gained hands-on industry experience by performing lighting design and calculations, scheduling distribution
+            boards, assisting with smart home installations, and conducting rigorous site inspections.</p>
+
+        <br>
+
+        <h3>Writing, Research & Business</h3>
+        <p>As an active member of my community, I dedicate time to Islamic research and writing thought leadership
+            reflections. Furthermore, I apply my entrepreneurial skills through business initiatives with Harji Farms,
+            fusing my technical knowledge with agricultural commerce.</p>
+    </section>
+
+    <footer id="contact">
+        <h2>Get In Touch</h2>
+        <p>I am always open to discussing engineering projects, IoT innovations, or potential internships.</p>
+        <div class="contact-links">
+            <a href="mailto:your@email.com">Email Me</a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank">LinkedIn</a>
+            <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+            <a href="tel:+1234567890">Phone</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
